@@ -2,8 +2,9 @@
 
 Mijn gekozen tech-stack bestaat uit:
 
-Docusaurus (framework)
-Wordpress (cms)
+* Docusaurus (framework)
+
+* Wordpress (cms)
 
 ## User experience
 
@@ -49,7 +50,9 @@ Ook zijn er meer dan [7000 GitHub repositories](https://github.com/facebook/docu
 
 Wordpress kan ik voor nu als CMS voor mijn teamgenoten nog niet goed onderbouwen, anders dan dat het veelgebruikt en simpel lijkt. Ik kom later terug op mijn ervaring met Wordpress als CMS.
 
-## Content managment experience
+## Content management experience
+
+Voor nu heb ik voor Wordpress gekozen omdat het me makkelijk lijkt om content toe te voegen. Daarnaast ziet het dashboard er overzichtelijk uit. Voor de complete content management experience moet ik nog een website opzetten en hier zelf content aan toevoegen.
 
 ## Bronnen
 
