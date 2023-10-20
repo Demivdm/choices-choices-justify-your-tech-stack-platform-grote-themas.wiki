@@ -56,6 +56,8 @@ Voor nu heb ik voor Wordpress gekozen omdat het me makkelijk lijkt om content to
 
 ## Bronnen
 
-https://docusaurus.io/showcase
-https://jamstack.org/generators/bowman/
-https://docusaurus.io/docs/category/getting-started
+* https://docusaurus.io/showcase
+
+* https://jamstack.org/generators/bowman/
+
+* https://docusaurus.io/docs/category/getting-started
