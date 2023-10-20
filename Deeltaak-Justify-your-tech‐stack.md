@@ -27,8 +27,28 @@ Omdat binnen de doelgroep de technische ervaring erg kan verschillen, is het de 
 
 ## Developer experience
 
+Om te beginnnen met het kiezen van een site generator, heb ik op jamstack gekeken welke site generators er allemaal zijn. Om het mezelf iets makkelijker te maken heb ik gefiltert op alleen javascript site generators. Mijn eerste keuze ging uit naar Sapper.js omdat de template Svelte is, en dat is iets waar ik al een beetje ervaring mee heb. 
+
+Na wat onderzoek kwam ik erachter dat Sveltekit de verbeterde versie is van Sapper, en dat het niet zoveel zin heeft om Sapper te gebruiken.
+
+![image](https://github.com/Demivdm/choices-choices-justify-your-tech-stack-platform-grote-themas/assets/112861166/37913e55-7f29-4f71-a4f6-2d7eaa17c252)
+
+Daarna ben ik voor Bowman gegaan. Een framework gebouwd op EJS en Node.js. Dit leek me makkelijker omdat het wederom een template heeft met een taal waar ik iets van ervaring mee heb. Omdat het een korte sprint is ben ik opzoek naar iets wat bij mijn project past, maar ook makkelijk te begrijpen is.(iets waarvoor ik geen nieuwe programmeertaal hoef te leren). 
+
+Vervolgens ben ik begonnen met de documentatie van Bowman doorlezen. Hier begon het eerste probleem. Omdat Bowman heel klein is (19 sterren) was er op internet niet veel over te vinden. Daarnaast is de documentatie niet erg uitgebreid, en verspreid over de repository van het project. Op Youtube waren geen video's te vinden over hoe je met Bowman moet werken. Gezien de korte tijd die ik heb om een tech-stack te kiezen en de pagina daarin te zetten, leek het me niet handig om iets te kiezen met zo weinig documentatie, en opzoek mogelijkheden. 
+
+Uiteindelijk ben ik voor Docusaurus gegaan omdat deze sitegenerator op React is gebouwd, wat voor mijn persoonlijke ontwikkeling fijn is. React wordt in het werkveld veel gebruikt, en ik heb er nog weinig ervaring mee. Wel is er veel op het internet over zowel React als Docusaurus te vinden. Docusaurus heeft een prettige pagina met een goede documentatie, dit zorgt ervoor dat ik een goede start kan maken.
+
+Qua CMS ben ik voor Wordpress gegaan omdat het 
+
+### Teamgenoten
+
+Hoewel React waarschijnlijk nieuw is voor (sommige) van mijn teamgenoten denk ik dat het met alle informatie die online en op de website is te vinden, prima te doen is. 
+
 ## Content managment experience
 
 ## Bronnen
 
 https://docusaurus.io/showcase
+https://jamstack.org/generators/bowman/
+https://docusaurus.io/docs/category/getting-started
