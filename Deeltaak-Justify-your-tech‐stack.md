@@ -35,15 +35,19 @@ Na wat onderzoek kwam ik erachter dat Sveltekit de verbeterde versie is van Sapp
 
 Daarna ben ik voor Bowman gegaan. Een framework gebouwd op EJS en Node.js. Dit leek me makkelijker omdat het wederom een template heeft met een taal waar ik iets van ervaring mee heb. Omdat het een korte sprint is ben ik opzoek naar iets wat bij mijn project past, maar ook makkelijk te begrijpen is.(iets waarvoor ik geen nieuwe programmeertaal hoef te leren). 
 
-Vervolgens ben ik begonnen met de documentatie van Bowman doorlezen. Hier begon het eerste probleem. Omdat Bowman heel klein is (19 sterren) was er op internet niet veel over te vinden. Daarnaast is de documentatie niet erg uitgebreid, en verspreid over de repository van het project. Op Youtube waren geen video's te vinden over hoe je met Bowman moet werken. Gezien de korte tijd die ik heb om een tech-stack te kiezen en de pagina daarin te zetten, leek het me niet handig om iets te kiezen met zo weinig documentatie, en opzoek mogelijkheden. 
+Vervolgens ben ik begonnen met de [documentatie](https://waldronmatt.github.io/bowman/) van Bowman doorlezen. Hier begon het eerste probleem. Omdat Bowman heel klein is (19 sterren) was er op internet niet veel over te vinden. Daarnaast is de documentatie niet erg uitgebreid, en verspreid over de repository van het project. Op Youtube waren geen video's te vinden over hoe je met Bowman moet werken. Gezien de korte tijd die ik heb om een tech-stack te kiezen en de pagina daarin te zetten, leek het me niet handig om iets te kiezen met zo weinig documentatie, en opzoek mogelijkheden. 
 
 Uiteindelijk ben ik voor Docusaurus gegaan omdat deze sitegenerator op React is gebouwd, wat voor mijn persoonlijke ontwikkeling fijn is. React wordt in het werkveld veel gebruikt, en ik heb er nog weinig ervaring mee. Wel is er veel op het internet over zowel React als Docusaurus te vinden. Docusaurus heeft een prettige pagina met een goede documentatie, dit zorgt ervoor dat ik een goede start kan maken.
 
-Qua CMS ben ik voor Wordpress gegaan omdat het 
+Qua CMS ben ik voor Wordpress gegaan omdat het over het algemeen veel gebruikt wordt, maar ik heb er zelf nog nooit mee gewerkt. Op het eerste gezicht lijkt wordpress me een goede cms omdat er veel over te vinden is. Daarnaast vind ik dat het dashboard er overzichtelijk uitziet. De enige uitdaging die ik voor nu zien gaat over het uploaden van video's. Op het moment weet ik nog niet hoe gemakkelijk dat gaat zijn. 
 
-### Teamgenoten
+### Team expertise
 
 Hoewel React waarschijnlijk nieuw is voor (sommige) van mijn teamgenoten denk ik dat het met alle informatie die online en op de website is te vinden, prima te doen is. 
+
+Ook zijn er meer dan [7000 GitHub repositories](https://github.com/facebook/docusaurus/forks) waarbij Docusaurus wordt gebruikt, wat aantoont dat er genoeg developers bezig zijn met Docusaurus. Dit betekent ook dat er veel voorbeelden beschikbaar zijn.
+
+Wordpress kan ik voor nu als CMS voor mijn teamgenoten nog niet goed onderbouwen, anders dan dat het veelgebruikt en simpel lijkt. Ik kom later terug op mijn ervaring met Wordpress als CMS.
 
 ## Content managment experience
 
