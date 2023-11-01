@@ -54,6 +54,10 @@ Wordpress kan ik voor nu als CMS voor mijn teamgenoten nog niet goed onderbouwen
 
 Voor nu heb ik voor Wordpress gekozen omdat het me makkelijk lijkt om content toe te voegen. Daarnaast ziet het dashboard er overzichtelijk uit. Voor de complete content management experience moet ik nog een website opzetten en hier zelf content aan toevoegen.
 
+## Wordpress + Docusaurus review
+
+Ik vond Docusaurus in combinatie met Wordpress geen succes. Het installeren van Wordpress duurde lang en was niet makkelijk. Ik had
+
 ## Bronnen
 
 * https://docusaurus.io/showcase
