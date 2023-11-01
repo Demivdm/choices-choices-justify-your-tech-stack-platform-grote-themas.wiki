@@ -62,6 +62,12 @@ Ik vond Docusaurus in combinatie met Wordpress geen succes. Het installeren van 
 
 ![docusaurus-page-refrence-err](https://github.com/Demivdm/choices-choices-justify-your-tech-stack-platform-grote-themas/assets/112861166/53a7bca1-7211-4071-b110-0d63df4da929)
 
+Uiteindelijk heb ik aan de hand van een React tutorial geprobeerd de data op te halen. Maar nu blijkt dat de code van de react tutorial niet werkte voor Docusaurus omdat het meer is gebaseerd op markdown. Een pagina op basis van markdown bleek uiteindelijk toch geen juiste keuze voor de pagina die ik ging maken. Wordpress bleek niet erg compatibel met Docusaurus. Daarom heb ik geprobeerd terug te gaan naar een framework wat ik wel kende, om te kijken of dit beter werkte in combinatie met Wordpress.
+
+Vervolgens heb ik geprobeerd Wordpress te koppelen aan Svelte. Natuurlijk moest ik eerst een plugin installeren. Ik heb een plugin van Graphql geinstalleerd, omdat ik ook een beter idee had hoe ik moet graphql data op moet halen. Vervolgens heb ik een env bestand aangemaakt met hierin een link naar de database. Het ophalen van de data ging bijna goed, ik liep alleen weer vast op het ophalen van data. Met console.log heb ik geprobeerd de data te loggen om te kijken waar het fout ging. Maar de data lijkt niet helemaal goed aan te komen, wanneer ik de query log krijg ik hem leeg terug. Daarnaast lijkt er iets mis te zijn met mijn array. Uiteindelijk ben ik met Svelte, graphql en Wordpress wel verder gekomen dan met alleen docusaurus en wordpress.
+
+
+
 ## Bronnen
 
 * https://docusaurus.io/showcase
