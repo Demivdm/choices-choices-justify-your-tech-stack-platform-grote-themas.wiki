@@ -58,6 +58,10 @@ Voor nu heb ik voor Wordpress gekozen omdat het me makkelijk lijkt om content to
 
 Ik vond Docusaurus in combinatie met Wordpress geen succes. Het installeren van Wordpress duurde lang en was niet makkelijk. Ik heb geprobeerd mySQL en phpmyadmin te installeren, maar dit ging niet zonder errors. Uiteindelijk heb ik dit probleem opgelost door XAMP te installeren. Daarna ging de installatie van wordpress vrij makkelijk. Vervolgens kwam ik erachter dat je geen standaard geen custom queries kan maken. Hiervoor heb ik een aantal plugins gedownload. Op dit punt was ik al niet meer zo enthousiast over Wordpress, omdat er veel plugins geinstalleerd moesten worden om alleen de data op te kunnen halen. De hoeveelheid plugins die ik moest downloaden dragen niet bij aan een developers experience. 
 
+![wordpress-error](https://github.com/Demivdm/choices-choices-justify-your-tech-stack-platform-grote-themas/assets/112861166/4a728405-1408-4fac-87d4-2c0fbc1f51c2)
+
+![docusaurus-page-refrence-err](https://github.com/Demivdm/choices-choices-justify-your-tech-stack-platform-grote-themas/assets/112861166/53a7bca1-7211-4071-b110-0d63df4da929)
+
 ## Bronnen
 
 * https://docusaurus.io/showcase
